@@ -1,25 +1,204 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f1ea;
+    color: #1b1b1b;
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h3, h4 {
+    font-family: 'Special Elite', monospace;
+}
+
+header, main, footer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main {
+    background-color: #ffffff;
+    padding-bottom: 40px;
+}
+
 nav {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
     background-color: #e8dfc9;
-    color: #6b0f1a;
+    border-bottom: 3px solid #6b0f1a;
 }
 
-nav a.active {
-    text-decoration: underline;
-    text-decoration-color: #E54B4B;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 6px;
+#logo {
+    height: 75px;
+    width: auto;
+    display: block;
 }
 
-nav a {
-    justify-self: right;
-    text-align: center;
-    color: #6b0f1a;
+#navBtn {
+    display: flex;
+    gap: 20px;
+}
+
+#navBtn button {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+#navBtn a {
+    display: inline-block;
+    background-color: #1b1b1b;
+    color: #e8dfc9;
+    font-family: 'Special Elite', monospace;
+    font-size: 1rem;
     text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 4px;
+}
+
+#navBtn a:hover,
+#navBtn a.active {
+    background-color: #6b0f1a;
+    color: #ffffff;
+}
+
+#hero {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    border-bottom: 4px solid #1b1b1b;
+}
+
+#heroImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#heroText {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(27, 27, 27, 0.68);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    color: #ffffff;
+    padding: 20px;
+}
+
+#heroText h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.9);
+}
+
+#heroText h3 {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #e8dfc9;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+#homeCase {
+    max-width: 950px;
+    margin: 50px auto 20px auto;
     padding: 35px;
+    background-color: #fdfbf7;
+    border: 1px solid #e8dfc9;
+    border-left: 6px solid #6b0f1a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 35px;
+    row-gap: 12px;
+    align-items: center;
 }
 
-nav a:hover {
-    color:#E54B4B;
+#homeCase img {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    width: 100%;
+    height: auto;
+    border: 3px solid #1b1b1b;
+    display: block;
 }
 
+#homeCase h4 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    margin: 0;
+    align-self: end;
+    font-size: 1.8rem;
+    color: #6b0f1a;
+}
+
+#homeCase p {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    margin: 0;
+    align-self: start;
+    width: 100%;
+    font-size: 1.05rem;
+    color: #1b1b1b;
+}
+
+footer {
+    background-color: #e8dfc9;
+    border-top: 3px solid #6b0f1a;
+    padding: 45px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+footer button {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+footer button a {
+    display: inline-block;
+    background-color: #6b0f1a;
+    color: #ffffff;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.35rem;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+footer button a:hover {
+    background-color: #1b1b1b;
+    transform: translateY(-2px);
+}
+
+footer p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    color: #1b1b1b;
+}
