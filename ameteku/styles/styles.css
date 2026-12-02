@@ -68,6 +68,7 @@ nav {
     color: #ffffff;
 }
 
+/* Home Hero */
 #hero {
     position: relative;
     width: 100%;
@@ -117,6 +118,7 @@ nav {
     text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.9);
 }
 
+/* Home Featured Case */
 #homeCase {
     max-width: 950px;
     margin: 50px auto 20px auto;
@@ -161,6 +163,246 @@ nav {
     color: #1b1b1b;
 }
 
+/* Subpage Banners (files.html & submit.html) */
+.banner {
+    width: 100%;
+    min-height: 280px;
+    background-color: #1b1b1b;
+    border-bottom: 4px solid #6b0f1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 40px 20px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.banner h3 {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #e8dfc9;
+    letter-spacing: 1px;
+}
+
+/* Case Files Page (files.html) - 3-Column Wireframe Layout */
+#case1,
+#case2,
+#case3 {
+    max-width: 1080px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #fdfbf7;
+    border: 1px solid #e8dfc9;
+    border-left: 6px solid #6b0f1a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 240px 1fr 230px;
+    column-gap: 30px;
+    row-gap: 10px;
+    align-items: start;
+}
+
+#case1 img,
+#case2 img,
+#case3 img {
+    grid-column: 1 / 2;
+    grid-row: 1 / 5;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid #1b1b1b;
+    align-self: center;
+    display: block;
+}
+
+#case1 h4,
+#case2 h4,
+#case3 h4 {
+    grid-column: 2 / 3;
+    margin: 0;
+    font-size: 1.5rem;
+    color: #6b0f1a;
+}
+
+#case1 > p,
+#case2 > p,
+#case3 > p {
+    grid-column: 2 / 3;
+    margin: 0;
+    font-size: 0.98rem;
+    color: #1b1b1b;
+}
+
+#case2 a {
+    grid-column: 2 / 3;
+    color: #6b0f1a;
+    font-size: 0.9rem;
+    word-break: break-all;
+    text-decoration: underline;
+}
+
+#case1 form,
+#case2 form,
+#case3 form {
+    grid-column: 3 / 4;
+    grid-row: 1 / 5;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 20px;
+    border-left: 1px solid #e8dfc9;
+}
+
+#case1 form p,
+#case2 form p,
+#case3 form p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1b1b1b;
+}
+
+#case1 input[type="text"],
+#case2 input[type="text"],
+#case3 input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    border: 2px solid #e8dfc9;
+    border-radius: 4px;
+    color: #1b1b1b;
+}
+
+#case1 input[type="text"]:focus,
+#case2 input[type="text"]:focus,
+#case3 input[type="text"]:focus {
+    outline: none;
+    border-color: #6b0f1a;
+}
+
+#case1 button[type="submit"],
+#case2 button[type="submit"],
+#case3 button[type="submit"] {
+    width: 100%;
+    background-color: #6b0f1a;
+    color: #ffffff;
+    font-family: 'Special Elite', monospace;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#case1 button[type="submit"]:hover,
+#case2 button[type="submit"]:hover,
+#case3 button[type="submit"]:hover {
+    background-color: #1b1b1b;
+}
+
+/* Submit A Mystery Page (submit.html) - 2-Column Wireframe Layout */
+#form {
+    max-width: 1080px;
+    margin: 50px auto 20px auto;
+    padding: 40px;
+    background-color: #fdfbf7;
+    border: 1px solid #e8dfc9;
+    border-left: 6px solid #6b0f1a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    column-gap: 45px;
+    align-items: stretch;
+}
+
+#form > p {
+    margin: 0;
+    padding: 35px;
+    background-color: #e8dfc9;
+    border: 3px solid #1b1b1b;
+    display: flex;
+    align-items: center;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #1b1b1b;
+}
+
+#form form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+#form h4 {
+    margin: 14px 0 0 0;
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #6b0f1a;
+}
+
+#form h4:first-child {
+    margin-top: 0;
+}
+
+#form input[type="text"] {
+    width: 100%;
+    padding: 14px 15px;
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+    background-color: #ffffff;
+    border: 2px solid #1b1b1b;
+    border-radius: 4px;
+    color: #1b1b1b;
+}
+
+#form input[type="text"]:focus {
+    outline: none;
+    border-color: #6b0f1a;
+}
+
+#story {
+    height: 120px;
+}
+
+#form button {
+    align-self: flex-start;
+    margin-top: 16px;
+    background-color: #6b0f1a;
+    color: #ffffff;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.15rem;
+    letter-spacing: 1.5px;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#form button:hover {
+    background-color: #1b1b1b;
+    transform: translateY(-2px);
+}
+
+/* Footer */
 footer {
     background-color: #e8dfc9;
     border-top: 3px solid #6b0f1a;
